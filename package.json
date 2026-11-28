@@ -1,0 +1,39 @@
+{
+  "name": "blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain for sorokchat messenger",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "sorokchat",
+    "blockchain"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://github.com/sorokchat-messenger/blockchain#readme",
+  "bugs": {
+    "url": "https://github.com/sorokchat-messenger/blockchain/issues"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/sorokchat-messenger/blockchain.git"
+  },
+  "author": "Sorokovsky Andrey <Sorokovsky0809@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@sorokchat-messenger/core": "^1.0.0",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2"
+  }
+}
