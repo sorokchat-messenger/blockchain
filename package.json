@@ -1,5 +1,5 @@
 {
-  "name": "blockchain",
+  "name": "@sorokchat-messenger/blockchain",
   "version": "1.0.0",
   "description": "Blockchain for sorokchat messenger",
   "main": "./dist/index.js",
@@ -35,5 +35,8 @@
     "@sorokchat-messenger/core": "^1.0.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@sorokchat-messenger/cryptography-abstractions": "^1.0.4"
   }
 }
