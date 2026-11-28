@@ -28,6 +28,7 @@
     "type": "git",
     "url": "git+ssh://git@github.com/sorokchat-messenger/blockchain.git"
   },
+  "files": ["dist"],
   "author": "Sorokovsky Andrey <Sorokovsky0809@gmail.com>",
   "license": "MIT",
   "type": "module",
