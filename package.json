@@ -1,6 +1,6 @@
 {
   "name": "@sorokchat-messenger/blockchain",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Blockchain for sorokchat messenger",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -28,7 +28,9 @@
     "type": "git",
     "url": "git+ssh://git@github.com/sorokchat-messenger/blockchain.git"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "author": "Sorokovsky Andrey <Sorokovsky0809@gmail.com>",
   "license": "MIT",
   "type": "module",
