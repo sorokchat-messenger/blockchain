@@ -1,4 +1,10 @@
-import type {IHashing} from "@sorokchat-messenger/cryptography-abstractions";
+import type { IHashing } from "@sorokchat-messenger/cryptography-abstractions";
+
+export type SerializedBlock<T> = {
+    data: T;
+    hash: string;
+    previousHash: string | null
+}
 
 export class Block<T> {
     private readonly _data: T;
@@ -41,5 +47,17 @@ export class Block<T> {
         if (previousHash !== this._previousHash) return false;
         const hash = await Block.calculateHash(this._data, hashingService, previousHash);
         return hash === this._hash;
+    }
+
+    public serialize(): SerializedBlock<T> {
+        return {
+            data: this.data,
+            hash: this.hash,
+            previousHash: this._previousHash
+        };
+    }
+
+    public static deserialize<T>(block: SerializedBlock<T>): Block<T> {
+        return new Block<T>(block.data, block.hash, block.previousHash);
     }
 }
